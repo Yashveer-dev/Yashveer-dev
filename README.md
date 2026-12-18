@@ -11,6 +11,9 @@
   <a href="https://yashveer-dev.github.io/Krishimitra/"><img src="https://img.shields.io/badge/Krishimitra_Live-146C43?style=for-the-badge&logo=leaflet&logoColor=white" alt="Krishimitra Live" /></a>
   <a href="https://yashveer-dev.github.io/Financial-Risk-Engine/"><img src="https://img.shields.io/badge/Risk_Globe_Live-1E3A8A?style=for-the-badge&logo=webgl&logoColor=white" alt="Risk Engine Live" /></a>
   <a href="https://www.linkedin.com/in/yashveer-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://dev.to/yashveershukla"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community" /></a>
+  <a href="https://yashveershukla.medium.com/"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://peerlist.io/yashveershukla"><img src="https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white" alt="Peerlist" /></a>
   <a href="mailto:yashveer.shukla.2006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
